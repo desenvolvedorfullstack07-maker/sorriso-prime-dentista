@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorriso Prime — Odontologia Premium | Volta Redonda / Piraí - RJ</title>
+<meta name="description" content="Clareamento, lentes, implantes e ortodontia em Volta Redonda e Piraí - RJ. Avaliação gratuita pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2340; --navy2:#12325A; --gold:#C6A15B; --gold2:#E4C98C;
+  --bg:#FBFAF7; --white:#FFFFFF; --mist:#EEF3F8; --line:#E3E8EF;
+  --text:#16283F; --muted:#5E6E82; --green:#1FA855;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.15;color:var(--navy)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;transition:background .25s,color .25s,border-color .25s;cursor:pointer}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#B08D45}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:#178544}
+.btn-outline{border-color:#C9D4E2;color:var(--navy);background:transparent}
+.btn-outline:hover{border-color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+
+/* topo */
+.topbar{background:var(--navy);color:#D9E3EF;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.topbar b{color:var(--gold2);font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+.logo{font-family:'Playfair Display',serif;font-size:27px;font-weight:700;color:var(--navy);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--gold)}
+.logo small{display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:1px}
+nav{display:flex;gap:34px;font-size:14.5px;font-weight:500;color:var(--text)}
+nav a:hover{color:var(--gold)}
+header .btn{padding:12px 24px;font-size:14px}
+
+/* hero */
+.hero{background:var(--white);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;padding-top:84px;padding-bottom:84px}
+.rating{display:inline-flex;align-items:center;gap:8px;background:var(--mist);color:var(--navy);font-size:13.5px;font-weight:600;padding:8px 16px;border-radius:999px;margin-bottom:26px}
+.rating .stars{color:var(--gold);letter-spacing:2px}
+.hero h1{font-size:clamp(42px,5.6vw,66px);margin-bottom:22px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:520px;margin-bottom:36px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.hero-points{display:flex;gap:0;border-top:1px solid var(--line)}
+.hero-points div{flex:1;padding:20px 18px 0 0}
+.hero-points b{display:block;font-family:'Playfair Display',serif;font-size:19px;color:var(--navy);font-weight:600}
+.hero-points span{font-size:13px;color:var(--muted)}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:600px;object-fit:cover;border-radius:24px;background:var(--mist)}
+.hero-card{position:absolute;left:-28px;bottom:34px;background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 44px rgba(11,35,64,.12);padding:18px 22px;display:flex;gap:16px;align-items:center}
+.hero-card .price{font-family:'Playfair Display',serif;font-size:26px;color:var(--navy);font-weight:700}
+.hero-card small{display:block;color:var(--muted);font-size:12.5px;line-height:1.4}
+.hero-card .dot{width:44px;height:44px;border-radius:50%;background:var(--mist);display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+
+/* seções */
+section{padding:96px 0}
+.sec-head{max-width:640px;margin-bottom:56px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(32px,4vw,46px);margin-bottom:16px}
+.sec-head p{color:var(--muted);font-size:16.5px}
+
+/* tratamentos */
+.treatments{background:var(--bg)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:36px 32px;box-shadow:0 6px 24px rgba(11,35,64,.05);display:flex;flex-direction:column;transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:#D8C49A;box-shadow:0 14px 36px rgba(11,35,64,.09)}
+.card .num{font-family:'Playfair Display',serif;font-size:15px;color:var(--gold);letter-spacing:.2em;margin-bottom:20px}
+.card h3{font-size:24px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.card .from{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:26px}
+.card .value{font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:var(--navy);margin:2px 0 20px}
+.card .value small{font-family:'Inter',sans-serif;font-size:13.5px;font-weight:500;color:var(--muted)}
+.card .btn{justify-content:center;padding:13px 20px;font-size:14px}
+
+/* antes e depois */
+.ba-sec{background:var(--navy);color:#D9E3EF}
+.ba-sec h2{color:#fff}
+.ba-sec .sec-head p{color:#A9BAD0}
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.ba{position:relative;border-radius:24px;overflow:hidden;background:#0E2C50}
+.ba img{width:100%;height:480px;object-fit:cover}
+.ba .before{position:absolute;inset:0;filter:saturate(.45) brightness(.78) sepia(.35)}
+.ba .after-wrap{position:absolute;inset:0;overflow:hidden;width:55%}
+.ba .after-wrap img{width:100%;max-width:none}
+.ba .tag{position:absolute;top:18px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:rgba(11,35,64,.72);color:#fff;padding:6px 14px;border-radius:999px;z-index:3}
+.ba .tag.l{left:18px}.ba .tag.r{right:18px}
+.ba input[type=range]{position:absolute;left:0;right:0;bottom:22px;width:calc(100% - 48px);margin:0 24px;z-index:4;accent-color:var(--gold);height:28px;cursor:pointer}
+.ba-list{list-style:none;display:grid;gap:22px}
+.ba-list li{display:flex;gap:16px;align-items:flex-start}
+.ba-list .check{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-size:15px;margin-top:2px}
+.ba-list b{color:#fff;font-weight:600}
+.ba-list span{display:block;color:#A9BAD0;font-size:14.5px}
+
+/* dor / solução */
+.pain{background:var(--white)}
+.pain .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.pain img{width:100%;height:520px;object-fit:cover;border-radius:24px;background:var(--mist)}
+.pain h2{font-size:clamp(32px,4vw,44px);margin-bottom:20px}
+.pain p{color:var(--muted);font-size:16.5px;margin-bottom:18px;max-width:500px}
+.pain .btn{margin-top:14px}
+
+/* depoimentos */
+.testis{background:var(--bg)}
+.testi{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:36px 32px;box-shadow:0 6px 24px rgba(11,35,64,.05)}
+.testi .stars{color:var(--gold);letter-spacing:3px;margin-bottom:18px}
+.testi p{font-family:'Playfair Display',serif;font-size:19px;font-style:italic;color:var(--navy);line-height:1.55;margin-bottom:26px}
+.testi .who{display:flex;align-items:center;gap:14px}
+.testi .avatar{width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:18px}
+.testi .who b{display:block;font-size:15px;color:var(--navy)}
+.testi .who span{font-size:13px;color:var(--muted)}
+
+/* formulário */
+.booking{background:var(--mist)}
+.booking .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.booking h2{font-size:clamp(32px,4vw,44px);margin-bottom:18px}
+.booking .lead{color:var(--muted);font-size:16.5px;margin-bottom:30px;max-width:480px}
+.booking ul{list-style:none;display:grid;gap:14px;font-size:15px}
+.booking ul li{display:flex;gap:12px;align-items:center}
+.booking ul .check{flex:none;width:26px;height:26px;border-radius:50%;background:var(--white);border:1px solid var(--line);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:13px}
+form{background:var(--white);border:1px solid var(--line);border-radius:24px;box-shadow:0 18px 44px rgba(11,35,64,.08);padding:42px 38px}
+form h3{font-size:26px;margin-bottom:8px}
+form .sub{color:var(--muted);font-size:14.5px;margin-bottom:28px}
+label{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin-bottom:8px}
+input[type=text],input[type=tel],select{width:100%;padding:15px 16px;border:1px solid var(--line);border-radius:12px;font-family:'Inter',sans-serif;font-size:15.5px;color:var(--text);background:var(--bg);margin-bottom:20px;outline:none}
+input:focus,select:focus{border-color:var(--gold);background:#fff}
+form .btn{width:100%;justify-content:center;padding:17px;font-size:16px}
+form .note{text-align:center;font-size:13px;color:var(--muted);margin-top:16px}
+
+/* rodapé */
+footer{background:var(--navy);color:#A9BAD0;padding:72px 0 40px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;margin-bottom:52px}
+footer .logo{color:#fff}
+footer p{font-size:14.5px;max-width:340px;margin-top:16px}
+footer h4{color:#fff;font-size:13px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px;font-weight:700}
+footer ul{list-style:none;display:grid;gap:11px;font-size:14.5px}
+footer a:hover{color:var(--gold2)}
+footer .base{border-top:1px solid rgba(255,255,255,.12);padding-top:26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(11,35,64,.25)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+  nav{display:none}
+  .hero .wrap,.ba-grid,.pain .wrap,.booking .wrap{grid-template-columns:1fr;gap:44px}
+  .grid3{grid-template-columns:1fr 1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+  .hero-photo img{height:440px}
+  .hero-card{left:16px}
+}
+@media(max-width:600px){
+  section{padding:64px 0}
+  .hero .wrap{padding-top:52px;padding-bottom:56px}
+  .grid3,footer .cols{grid-template-columns:1fr}
+  .hero-points{flex-direction:column;gap:4px}
+  .hero-points div{padding-top:14px}
+  .hero-photo img,.ba img{height:360px}
+  .pain img{height:340px}
+  form{padding:32px 24px}
+  header .btn{display:none}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Volta Redonda / Piraí - RJ</span>
+  <span>Avaliação <b>gratuita</b> · Seg a Sáb, 8h às 19h</span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#inicio">Sorriso <span>Prime</span><small>Odontologia Premium</small></a>
+  <nav>
+    <a href="#inicio">Início</a><a href="#tratamentos">Tratamentos</a>
+    <a href="#antes-depois">Antes e Depois</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn-green" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gr%C3%A1tis">Agendar no WhatsApp</a>
+</div></header>
+
+<div class="hero" id="inicio"><div class="wrap">
+  <div>
+    <span class="rating"><span class="stars">★★★★★</span> 4.9 · +2.000 sorrisos transformados</span>
+    <h1>Seu sorriso perfeito <em>começa aqui</em></h1>
+    <p class="lead">Clareamento, lente de contato dental, implante e aparelho. Tratamento de alto padrão, sem dor e sem medo — com avaliação gratuita.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="#contato">Agendar Avaliação Grátis</a>
+      <a class="btn btn-outline" href="#antes-depois">Ver Antes e Depois</a>
+    </div>
+    <div class="hero-points">
+      <div><b>Avaliação Grátis</b><span>Sem compromisso</span></div>
+      <div><b>Parcelamos</b><span>Em até 12x no cartão</span></div>
+      <div><b>Humanizado</b><span>Atendimento sem pressa</span></div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1400&auto=format&fit=crop" alt="Atendimento odontológico premium na Sorriso Prime">
+    <div class="hero-card">
+      <div class="dot">✦</div>
+      <div><span class="price">R$ 497</span><small>Clareamento dental<br>Implante em até 12x sem juros</small></div>
+    </div>
+  </div>
+</div></div>
+
+<section class="treatments" id="tratamentos"><div class="wrap">
+  <div class="sec-head center reveal">
+    <div class="eyebrow">Tratamentos</div>
+    <h2>O que podemos fazer pelo seu sorriso?</h2>
+    <p>Tecnologia, estética e cuidado em cada detalhe. Escolha o tratamento e fale direto com a clínica.</p>
+  </div>
+  <div class="grid3">
+    <article class="card reveal"><div class="num">01</div><h3>Clareamento Dental</h3><p>Dentes até 5 tons mais brancos em 1 sessão, com proteção do esmalte.</p><div class="from">A partir de</div><div class="value">R$ 497</div><a class="btn btn-navy" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20saber%20sobre%20Clareamento%20Dental">Quero esse</a></article>
+    <article class="card reveal"><div class="num">02</div><h3>Lente de Contato Dental</h3><p>Sorriso de artista, natural e harmônico, desenhado para o seu rosto.</p><div class="from">A partir de</div><div class="value">R$ 1.497</div><a class="btn btn-navy" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20saber%20sobre%20Lente%20de%20Contato%20Dental">Quero esse</a></article>
+    <article class="card reveal"><div class="num">03</div><h3>Implante Dentário</h3><p>Volte a mastigar e sorrir sem medo, com planejamento digital completo.</p><div class="from">A partir de</div><div class="value">12x <small>de</small> R$ 199</div><a class="btn btn-navy" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20saber%20sobre%20Implante%20Dent%C3%A1rio">Quero esse</a></article>
+    <article class="card reveal"><div class="num">04</div><h3>Aparelho Ortodôntico</h3><p>Alinhe seu sorriso com acompanhamento próximo em todas as etapas.</p><div class="from">A partir de</div><div class="value">12x <small>de</small> R$ 149</div><a class="btn btn-navy" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20saber%20sobre%20Aparelho%20Ortod%C3%B4ntico">Quero esse</a></article>
+    <article class="card reveal"><div class="num">05</div><h3>Limpeza + Prevenção</h3><p>Sorriso saudável, hálito fresco e prevenção de cáries e gengivite.</p><div class="from">Valor</div><div class="value">R$ 97</div><a class="btn btn-navy" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20saber%20sobre%20Limpeza%20%2B%20Preven%C3%A7%C3%A3o">Quero esse</a></article>
+    <article class="card reveal"><div class="num">06</div><h3>Prótese / Facetas</h3><p>Reconstrução estética e funcional sob medida para o seu caso.</p><div class="from">Valor</div><div class="value">Sob consulta</div><a class="btn btn-navy" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20saber%20sobre%20Pr%C3%B3tese%20%2F%20Facetas">Quero esse</a></article>
+  </div>
+</div></section>
+
+<section class="ba-sec" id="antes-depois"><div class="wrap">
+  <div class="ba-grid">
+    <div class="ba reveal" id="baBox">
+      <img class="before" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop" alt="Antes do tratamento">
+      <div class="after-wrap" id="afterWrap"><img id="afterImg" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop" alt="Depois do tratamento"></div>
+      <span class="tag l">Depois</span><span class="tag r">Antes</span>
+      <input type="range" id="baRange" min="0" max="100" value="55" aria-label="Arraste para ver a transformação">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Antes e Depois</div>
+      <h2 style="font-size:clamp(32px,4vw,44px);margin-bottom:18px">Arraste para ver a transformação</h2>
+      <p style="color:#A9BAD0;margin-bottom:36px;max-width:480px">Resultados reais começam com um plano bem feito. Na avaliação gratuita, mostramos o caminho ideal para o seu sorriso.</p>
+      <ul class="ba-list">
+        <li><span class="check">✓</span><div><b>Planejamento digital</b><span>Você vê o resultado esperado antes de começar.</span></div></li>
+        <li><span class="check">✓</span><div><b>Sem dor, sem medo</b><span>Anestesia moderna e atendimento humanizado.</span></div></li>
+        <li><span class="check">✓</span><div><b>Parcelamento facilitado</b><span>Tratamentos em até 12x no cartão.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="pain"><div class="wrap">
+  <img class="reveal" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1200&auto=format&fit=crop" alt="Dentista da Sorriso Prime">
+  <div class="reveal">
+    <div class="eyebrow">Você merece sorrir</div>
+    <h2>Você tem vergonha de sorrir nas fotos?</h2>
+    <p>Muita gente esconde o sorriso por causa de dentes amarelados, tortos ou faltando. Isso afeta a autoestima, o trabalho e até os relacionamentos.</p>
+    <p>A gente resolve isso com um plano claro, sem dor e com parcelamento que cabe no bolso. Agende sua avaliação grátis hoje.</p>
+    <a class="btn btn-gold" target="_blank" rel="noopener" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20sorrir%20sem%20vergonha.%20Quero%20minha%20avalia%C3%A7%C3%A3o%20gr%C3%A1tis">Quero sorrir sem vergonha</a>
+  </div>
+</div></section>
+
+<section class="testis" id="depoimentos"><div class="wrap">
+  <div class="sec-head center reveal">
+    <div class="eyebrow">Depoimentos</div>
+    <h2>Quem já transformou o sorriso</h2>
+    <p>Pacientes de Volta Redonda e Piraí que confiaram na Sorriso Prime.</p>
+  </div>
+  <div class="grid3">
+    <article class="testi reveal"><div class="stars">★★★★★</div><p>“Eu tinha medo de dentista, aqui eu dormi na cadeira. Melhor clínica de Volta Redonda!”</p><div class="who"><div class="avatar">M</div><div><b>Mariana S.</b><span>Volta Redonda - RJ</span></div></div></article>
+    <article class="testi reveal"><div class="stars">★★★★★</div><p>“Fiz clareamento e meu sorriso mudou totalmente. Todo mundo pergunta o que eu fiz.”</p><div class="who"><div class="avatar">C</div><div><b>Carlos E.</b><span>Piraí - RJ</span></div></div></article>
+    <article class="testi reveal"><div class="stars">★★★★★</div><p>“Fiz meu implante e voltei a comer de tudo. Atendimento nota 10.”</p><div class="who"><div class="avatar">J</div><div><b>Juliana P.</b><span>Volta Redonda - RJ</span></div></div></article>
+  </div>
+</div></section>
+
+<section class="booking" id="contato"><div class="wrap">
+  <div class="reveal">
+    <div class="eyebrow">Avaliação Grátis</div>
+    <h2>Dê o primeiro passo hoje</h2>
+    <p class="lead">Preencha ao lado e caia direto no nosso WhatsApp. Respondemos em horário comercial, sem compromisso.</p>
+    <ul>
+      <li><span class="check">✓</span> Avaliação gratuita e sem compromisso</li>
+      <li><span class="check">✓</span> Plano de tratamento com valores claros</li>
+      <li><span class="check">✓</span> Parcelamento em até 12x no cartão</li>
+      <li><span class="check">✓</span> Volta Redonda / Piraí - RJ</li>
+    </ul>
+  </div>
+  <form id="bookForm" class="reveal">
+    <h3>Quero minha avaliação grátis</h3>
+    <p class="sub">Leva menos de 1 minuto.</p>
+    <label for="nome">Seu nome</label>
+    <input type="text" id="nome" placeholder="Ex: Maria Silva" required>
+    <label for="fone">Seu WhatsApp</label>
+    <input type="tel" id="fone" placeholder="(24) 99999-9999" required>
+    <label for="trat">O que você quer tratar?</label>
+    <select id="trat">
+      <option>Clareamento</option><option>Implante</option><option>Aparelho</option>
+      <option>Lente de contato dental</option><option>Dor de dente</option><option>Limpeza</option>
+    </select>
+    <button class="btn btn-green" type="submit">Quero minha avaliação grátis</button>
+    <p class="note">Você será direcionado ao WhatsApp da clínica.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="logo" href="#inicio">Sorriso <span>Prime</span><small style="color:#8FA3BC">Odontologia Premium</small></a>
+      <p>Odontologia estética e reabilitadora de alto padrão em Volta Redonda e Piraí - RJ.</p>
+    </div>
+    <div>
+      <h4>Tratamentos</h4>
+      <ul>
+        <li><a href="#tratamentos">Clareamento Dental</a></li>
+        <li><a href="#tratamentos">Lente de Contato Dental</a></li>
+        <li><a href="#tratamentos">Implante Dentário</a></li>
+        <li><a href="#tratamentos">Aparelho Ortodôntico</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <ul>
+        <li>Volta Redonda / Piraí - RJ</li>
+        <li>Seg a Sáb · 8h às 19h</li>
+        <li><a target="_blank" rel="noopener" href="https://wa.me/5524999241413">WhatsApp (24) 99924-1413</a></li>
+        <li><a target="_blank" rel="noopener" href="https://instagram.com/gomes.francisdasilva">Instagram @gomes.francisdasilva</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="base">
+    <span>© Sorriso Prime · Francis da Silva</span>
+    <span>Volta Redonda / Piraí - RJ</span>
+  </div>
+</div></footer>
+
+<a class="wa-float" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp" href="https://wa.me/5524999241413?text=Oi%2C%20quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gr%C3%A1tis">
+<svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5.1 2.4 7.2L4 29l7.1-2.3c1.5.8 3.2 1.2 4.9 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm5.9 16.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.7-5.6-4.9-.1-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.4.4-.1.8.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.2.9-.1l1.2-1.4c.3-.4.6-.3 1-.2l2.7 1.3c.4.2.7.3.8.5 0 .1 0 .7-.2 1.3z"/></svg>
+</a>
+
+<script>
+// Antes e depois: slider simples, sem efeitos exagerados
+(function(){
+  var range=document.getElementById('baRange'),wrap=document.getElementById('afterWrap'),img=document.getElementById('afterImg'),box=document.getElementById('baBox');
+  function sync(){ img.style.width=box.clientWidth+'px'; }
+  function apply(){ wrap.style.width=range.value+'%'; }
+  range.addEventListener('input',apply);
+  window.addEventListener('resize',sync);
+  sync();apply();
+})();
+// Formulário -> WhatsApp
+document.getElementById('bookForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var trat=document.getElementById('trat').value;
+  var msg='Oi, sou '+(nome||'...')+', quero minha avaliação grátis para '+trat;
+  window.open('https://wa.me/5524999241413?text='+encodeURIComponent(msg),'_blank');
+});
+// Entrada suave ao rolar
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);} });
+  },{threshold:.12});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
